@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hi, I'm Angel
+
+I'm a Computer Science graduate from New York University.
+
+I'm interested in building full-stack apps, AI-powered systems, and computer vision tools.
+
+My tech stack:
+- **Languages:** Python, Java, C++, JavaScript
+- **Data + AI:** PostgreSQL, MySQL, embeddings/RAG, LLM APIs
 
 <!--
 **AngelMM26/AngelMM26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
